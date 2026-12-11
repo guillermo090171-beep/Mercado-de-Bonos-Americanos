@@ -1,1 +1,1 @@
-new Chart(document.getElementById("chart"),{type:"line",data:{labels:["3M","6M","1A","2A","5A","10A","20A","30A"],datasets:[{label:"Rentabilidad",data:[4.38,4.54,4.70,4.78,4.78,4.92,5.35,5.31],borderColor:"#2563eb"}]}});
+console.log("TreasuryMarket");
